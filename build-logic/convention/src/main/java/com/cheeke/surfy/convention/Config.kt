@@ -22,7 +22,7 @@ object Config {
         }.getOrDefault("\"key not found\"")
 
     object ApplicationSetting {
-        const val COMPILE_SDK_VERSION = 36
+        const val COMPILE_SDK_VERSION = 37
         const val MIN_SDK_VERSION = 26
         const val TEST_INSTRUMENTATION_RUNNER = "androidx.test.runner.AndroidJUnitRunner"
         const val SURFY_TEST_INSTRUMENTATION_RUNNER = "androidx.test.runner.AndroidJUnitRunner"
@@ -33,7 +33,7 @@ object Config {
 
     object Library {
         const val MIN_SDK_VERSION = 26
-        const val COMPILE_SDK_VERSION = 36
+        const val COMPILE_SDK_VERSION = 37
     }
 
     sealed class Application(
