@@ -229,7 +229,8 @@ fun MovieDetailComponent(
     Column(
         modifier = Modifier
             .fillMaxSize()
-            .verticalScroll(state = scrollState)
+            .verticalScroll(state = scrollState),
+        verticalArrangement = Arrangement.spacedBy(space = dp12)
     ) {
         TitleComponent(
             isFavorite = movie.isFavorite,

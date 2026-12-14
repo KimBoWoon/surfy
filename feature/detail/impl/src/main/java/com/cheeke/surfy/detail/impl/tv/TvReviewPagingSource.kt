@@ -13,7 +13,11 @@ class TvReviewPagingSource(
     private val language: String,
     private val region: String
 ) : PagingSource<Int, Review>() {
-    override fun getRefreshKey(state: PagingState<Int, Review>): Int? = 1
+    override fun getRefreshKey(state: PagingState<Int, Review>): Int? =
+        state.anchorPosition?.let { anchorPosition ->
+            val anchorPage = state.closestPageToPosition(anchorPosition)
+            anchorPage?.prevKey ?: anchorPage?.nextKey
+        }
 
     override suspend fun load(params: LoadParams<Int>): LoadResult<Int, Review> =
         try {

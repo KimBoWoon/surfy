@@ -75,5 +75,9 @@ gradlePlugin {
             id = libs.plugins.cheeke.android.test.get().pluginId
             implementationClass = "AndroidTestConventionPlugin"
         }
+        register("kotlinSerialization") {
+            id = libs.plugins.cheeke.kotlin.serialization.get().pluginId
+            implementationClass = "KotlinSerializationConventionPlugin"
+        }
     }
 }

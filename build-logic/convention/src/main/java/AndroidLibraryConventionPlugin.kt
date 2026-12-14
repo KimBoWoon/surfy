@@ -15,7 +15,7 @@ class AndroidLibraryConventionPlugin : Plugin<Project> {
         with(receiver = target) {
             apply(plugin = "com.android.library")
             apply(plugin = "kotlin-parcelize")
-            apply(plugin = "org.jetbrains.kotlin.plugin.serialization")
+            apply(plugin = "cheeke.kotlin.serialization")
 
             extensions.configure<LibraryExtension> {
                 defaultConfig {

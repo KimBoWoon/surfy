@@ -12,7 +12,7 @@ class AndroidFeatureConventionPlugin : Plugin<Project> {
         with(receiver = target) {
             apply(plugin = "cheeke.android.library")
             apply(plugin = "cheeke.hilt")
-            apply(plugin = "org.jetbrains.kotlin.plugin.serialization")
+            apply(plugin = "cheeke.kotlin.serialization")
 
             extensions.configure<LibraryExtension> {
                 testOptions.animationsDisabled = true
@@ -26,7 +26,6 @@ class AndroidFeatureConventionPlugin : Plugin<Project> {
                 "implementation"(dependency = libs.findLibrary("androidx.lifecycle.runtimeCompose").get())
                 "implementation"(dependency = libs.findLibrary("androidx.lifecycle.viewModelCompose").get())
                 "implementation"(dependency = libs.findLibrary("androidx.navigation.compose").get())
-                "implementation"(dependency = libs.findLibrary("kotlinx.serialization.json").get())
                 "testImplementation"(dependency = libs.findLibrary("androidx.navigation.testing").get())
                 "androidTestImplementation"(dependency = libs.findLibrary("androidx.lifecycle.runtimeTesting").get())
             }

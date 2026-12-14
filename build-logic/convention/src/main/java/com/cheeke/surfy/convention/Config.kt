@@ -16,10 +16,10 @@ object Config {
         }
     }
 
-    fun getProp(propertyKey: String): String =
+    fun getPropOrNull(propertyKey: String): String? =
         runCatching {
             prop.getProperty(propertyKey)
-        }.getOrDefault("\"key not found\"")
+        }.getOrDefault(defaultValue = null)
 
     object ApplicationSetting {
         const val COMPILE_SDK_VERSION = 37

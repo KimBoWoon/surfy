@@ -19,7 +19,7 @@ import javax.inject.Inject
 
 class GetMovieDetailUseCase @Inject constructor(
     private val userDataRepository: UserDataRepository,
-    private val repository: MovieRepository,
+    private val repository: MovieRepository
 ) {
     @OptIn(ExperimentalCoroutinesApi::class)
     operator fun invoke(id: Int): Flow<Movie> =

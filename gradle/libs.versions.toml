@@ -60,7 +60,7 @@ kotlinxCoroutines = "1.11.0"
 espressoCore = "3.7.0"
 
 # hilt
-hilt = "2.60.1"
+hilt = "2.61"
 hiltExt = "1.4.0"
 
 # retrofit2
@@ -88,7 +88,7 @@ firebasePerfPlugin = "2.0.2"
 androidxTestRules = "1.7.0"
 androidxTestCore = "1.7.0"
 androidxTestRunner = "1.7.0"
-io-mockk = "1.14.12"
+io-mockk = "1.14.13"
 
 # robolectric
 robolectric = "4.18.1"
@@ -278,5 +278,6 @@ cheeke-android-library-compose = { id = "cheeke.android.library.compose" }
 cheeke-android-room = { id = "cheeke.android.room" }
 cheeke-hilt = { id = "cheeke.hilt" }
 cheeke-jvm-library = { id = "cheeke.jvm.library" }
-cheeke-android-test = { id = "nowinandroid.android.test" }
+cheeke-android-test = { id = "cheeke.android.test" }
+cheeke-kotlin-serialization = { id = "cheeke.kotlin.serialization" }
 android-test = { id = "com.android.test", version.ref = "agp" }
